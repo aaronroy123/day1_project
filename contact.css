@@ -1,0 +1,14 @@
+.contact{
+    background-color:#111827;
+    padding:50px;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.contact p{
+    margin:10px;
+}

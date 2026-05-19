@@ -1,0 +1,24 @@
+.skills{
+    padding:60px 20px;
+    text-align:center;
+    background-color:#1e293b;
+}
+
+.skills h2{
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+.skill_box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.skill{
+    background-color:#334155;
+    padding:15px 25px;
+    border-radius:10px;
+    font-size:18px;
+}
